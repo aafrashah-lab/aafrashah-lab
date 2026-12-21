@@ -1,6 +1,10 @@
-# Hi there, I'm Aafra Shah! 👋
+<div align="center">
 
-### Student | Tech Enthusiast | Curious Learner
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080F19,100:123044&height=200&section=header&text=Aafra%20Shah&fontSize=52&fontColor=67E8F9&animation=fadeIn&fontAlignY=40&desc=Student%20%7C%20Tech%20Enthusiast%20%7C%20Curious%20Learner&descSize=16&descAlignY=65" alt="Profile Banner"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=550&lines=Learning.+Creating.+Growing.;Turning+Ideas+into+Projects;Exploring+the+World+of+Technology;Building+Skills+One+Project+at+a+Time" alt="Typing Animation"/>
+
+</div>
 
 I'm a third-year student with a passion for technology,
 creativity, and problem-solving. I enjoy exploring new
