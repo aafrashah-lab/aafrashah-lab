@@ -27,11 +27,12 @@ experiments, projects, and progress.
 - ⚡ Fun fact: I enjoy singing and combining creativity
   with technology.
 
-## 💻 Technical Exposure
+## 💻 Technologies I'm Exploring
 
-- Python Programming
-- Arduino
-- Hardware and Software Projects
+![Python](https://img.shields.io/badge/Python-123044?style=for-the-badge&logo=python&logoColor=67E8F9)
+![Arduino](https://img.shields.io/badge/Arduino-123044?style=for-the-badge&logo=arduino&logoColor=67E8F9)
+
+*Building practical skills through hands-on projects.*
 
 ## 🎯 My Goals
 
