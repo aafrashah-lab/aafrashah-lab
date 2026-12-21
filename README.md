@@ -43,6 +43,13 @@ experiments, projects, and progress.
 - Gain real-world technical experience.
 
 ---
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=aafrashah-lab&show_icons=true&hide_border=true&bg_color=080F19&title_color=67E8F9&text_color=ECFEFF&icon_color=00D9FF" alt="GitHub Stats"/>
+
+</div>
 
 ### Learning. Creating. Growing.
 
